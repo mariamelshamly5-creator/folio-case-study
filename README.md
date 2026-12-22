@@ -1,34 +1,46 @@
-# Folio — فوليو (مكتبتك في جيبك) 📚✨
+# FOLIO
+**A Cairo bookshop, rebuilt for the pocket.**
 
-[![Live Case Study](https://shields.io)](https://folio-reads-eight.vercel.app/)
+An editorial UX/UI case study reimagining digital reading and local bookstore discovery. Designed across 22 screens for both readers and independent booksellers.
 
-**Folio** is a UX/UI Case Study inspired by the warmth of an old Cairo bookshop—reimagined as a mobile app (iPhone 13/14) for readers and the local bookstores that serve them.
-
----
-
-### 🔗 Live Preview
-👉 **[Explore the Interactive Case Study](https://folio-reads-eight.vercel.app/)**
+[**View Live Case Study →**](https://vercel.app)
 
 ---
 
-### 🎯 Project Overview
-- **Role:** UX/UI Designer
-- **Scope:** Reader & Seller Flows (22 Screens across 5 Chapters)
-- **Tools:** Figma, Claude
+### Overview
 
-### 💡 Key Problems & Design Solutions
-1. **Cold & Transactional Flows → Walnut Shelf UI:** Replaced sterile grids with a warm wooden bookcase (*Reading, Finished, Want to Read*) featuring gold-leaf progress strips.
-2. **"What Should I Read?" → Mood Chips & Folio AI:** Added mood-based discovery and an AI companion that recommends books based on feelings rather than just keywords.
-3. **Paper vs. Screen → Digital ⇄ Physical Switch:** Unified both formats in a single product and checkout flow—leading either to an instant reader or a live delivery tracker.
-4. **Fading Reading Habits → Progress Against Yourself:** Designed streaks with a grace day, monthly goal rings, badges, and Reading Personalities.
-
-### 🎨 Design System Highlights
-- **Palette:** Forest Green (`#2D4A2D`), Aged Gold (`#C9A84C`), Parchment (`#F5EFE0`), Walnut (`#5C4A30`).
-- **Typography:** *Playfair Display* for editorial headlines & *DM Sans* for clean interface elements.
+| Attribute | Details |
+| :--- | :--- |
+| **Role** | UX/UI Designer |
+| **Platform** | iOS (iPhone 13 / 14) |
+| **Deliverables** | End-to-End Case Study, Design System, 22 UI Screens |
+| **Tools** | Figma, Claude |
 
 ---
 
-### 👩‍💻 Designer
-**Mariam Elshamly** — UX/UI Designer based in Cairo  
-- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
-- **Email:** mariamelshamly5@gmail.com
+### The Problem & Design Decisions
+
+* **Transactional Grids → The Walnut Shelf**  
+  Replaced sterile book thumbnails with a tactile wooden bookcase (*Reading, Finished, Want to Read*) anchored by gold-leaf progress indicators.
+
+* **Keyword Search → Mood-Driven Discovery**  
+  Introduced mood chips and **Folio AI**—a conversational companion that recommends titles based on emotional tone rather than exact titles.
+
+* **Fragmented Formats → Digital ⇄ Physical Switch**  
+  Unified e-books and print editions into a single product and checkout flow, routing users seamlessly to either an instant reader or a live delivery tracker.
+
+* **Fading Habits → Personal Milestones**  
+  Built calm, self-paced tracking using grace-day streaks, monthly goal rings, and custom Reading Personalities.
+
+---
+
+### Design System
+
+* **Color Palette:** Forest Green `#2D4A2D` · Aged Gold `#C9A84C` · Parchment `#F5EFE0` · Walnut `#5C4A30` · Night `#2A1E10`
+* **Typography:** *Playfair Display* (Editorial Headlines) & *DM Sans* (Interface & Microcopy)
+
+---
+
+**Mariam Elshamly**  
+UX/UI Designer · Cairo  
+[LinkedIn](https://linkedin.com) · [mariamelshamly5@gmail.com](mailto:mariamelshamly5@gmail.com)
